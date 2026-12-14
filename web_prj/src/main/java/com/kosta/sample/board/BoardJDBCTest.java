@@ -18,9 +18,9 @@ public class BoardJDBCTest {
 	//오라클 연결 메서드 = give : parameter
 	//              = take  : return
 
-	private static final String DB_URL = "jdbc:oracle:thin:@127.0.0.1:1521:XE";
-	private static final String DB_ID = "it";
-	private static final String DB_PW = "0000";
+	private static final String DB_URL = System.getenv("DB_URL");
+	private static final String DB_ID = System.getenv("DB_USERNAME");
+	private static final String DB_PW = System.getenv("DB_PASSWORD");
 
 	
 	/**
