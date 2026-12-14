@@ -9,9 +9,9 @@ import java.util.HashMap;
 import java.sql.DriverManager;
 
 public class JDBCCallTest {
-	static final String DB_URL = "jdbc:oracle:thin:@127.0.0.1:1521:XE";
-	static final String DB_ID = "it";
-	static final String DB_PW = "0000";
+	static final String DB_URL = System.getenv("DB_URL");
+	static final String DB_ID = System.getenv("DB_USERNAME");
+	static final String DB_PW = System.getenv("DB_PASSWORD");
 	
 	public static void main(String[] args) {
 		Connection conn = null;
