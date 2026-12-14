@@ -19,7 +19,7 @@ public class JDBCTest {
 			// 오라클 드라이버를 사용하겠다는 의미
 			Class.forName("oracle.jdbc.driver.OracleDriver");
 			// 자신의 주소값에 scott 라는 아이디와 tiger 의 비밀번호로 접속함
-			conn = DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:xe", "it", "0000");
+			conn = DriverManager.getConnection(System.getenv("DB_URL"), System.getenv("DB_USERNAME"), System.getenv("DB_PASSWORD"));
 
 			stmt = conn.createStatement();
 			// EMP 테이블 전체조회하기위한 쿼리문
